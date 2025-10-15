@@ -1,0 +1,19 @@
+🟢 5. Network Topology Simulation (Using Cisco Packet Tracer)
+
+Goal: Understand how devices communicate in a network.
+Concepts learned: routers, switches, IP addressing, subnetting
+
+How it works:
+
+I) Open Cisco Packet Tracer
+
+ii) Add 2 PCs and 1 Switch (we can add more pc for the topology setup and check how it works)
+
+iii) Connect cables
+
+iv)Assign IP addresses (e.g., PC1 → 192.168.1.1, PC2 → 192.168.1.2)
+
+v) Test by pinging PC2 from PC1
+
+👉 You’ll see visually how packets move between devices.
+It’s one of the best beginner exercises to understand networking flow.
